@@ -1,0 +1,30 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-addons",
+  "name": "sevenbytepaycell_admin",
+  "license": "proprietary",
+  "category": "payments",
+  "description": {
+    "name": "Paycell Payment Module",
+    "tagline": "Credentials, environment and reporting for the Turkcell Paycell gateway.",
+    "long": "Companion admin module for the Paycell payment gateway. Stores your Paycell credentials AES-256-GCM encrypted, toggles Test / Live mode, and provides a branded dashboard with payment volume, estimated commission and full transaction history. Also shows the exact Call Back URL and domain to register with Paycell.",
+    "features": [
+      "AES-256-GCM encrypted credential storage",
+      "Test / Live environment toggle (explicit go-live opt-in)",
+      "Dashboard: volume, successful count, pending, estimated commission",
+      "Searchable transaction history with per-transaction detail and reversals",
+      "Per-admin credential-manager access control",
+      "Shows the Call Back URL and CORS domain to register with Paycell"
+    ]
+  },
+  "support": {
+    "homepage": "https:\/\/7byte.dev\/",
+    "docs_url": "https:\/\/github.com\/7byteDev\/7byte-paycell-whmcs"
+  },
+  "authors": [
+    {
+      "name": "7byte.dev",
+      "homepage": "https:\/\/7byte.dev\/"
+    }
+  ]
+}

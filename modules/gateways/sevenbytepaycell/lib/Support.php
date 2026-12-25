@@ -126,7 +126,8 @@ function sevenbytepaycell_install_schema()
             $t->string('provider_reference', 64)->nullable();
             $t->text('safe_result')->nullable();
             $t->timestamps();
-            $t->index(array('original_reference_number', 'status'));
+            // Explicit short name: the auto-generated name would exceed MySQL's 64-char identifier limit.
+            $t->index(array('original_reference_number', 'status'), 'spc_rev_origref_status');
         });
     }
 
