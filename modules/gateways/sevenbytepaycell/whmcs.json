@@ -1,0 +1,31 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-gateways",
+  "name": "sevenbytepaycell",
+  "license": "proprietary",
+  "category": "payments",
+  "description": {
+    "name": "Paycell Payment Module",
+    "tagline": "Accept Turkcell Paycell credit / debit card payments with 3-D Secure.",
+    "long": "Self-hosted WHMCS payment gateway for Turkcell Paycell. The card is tokenised in the customer's browser via getCardTokenSecure, so the card number never touches your server (PCI SAQ-A). The charge runs through getThreeDSession, the bank 3-D Secure page and provisionAll; the 3-D result is verified with getThreeDSessionResult (responseCode 0 + threeDResult 0 + mdStatus 1) before the invoice is settled idempotently (keyed on referenceNumber). Non-3D is an explicit admin opt-in. Native WHMCS refunds call Paycell reverse (same-day) or refundAll (after day-end). AES-256-GCM encrypted credential storage and a branded admin dashboard. Test mode is enabled by default; live charging is an explicit opt-in.",
+    "features": [
+      "Browser-side card tokenisation (getCardTokenSecure) — PCI SAQ-A",
+      "3-D Secure by default (getThreeDSession / getThreeDSessionResult / provisionAll)",
+      "Non-3D card payments as an explicit admin option",
+      "TRY with optional instalments; account-enabled currencies",
+      "Idempotent settlement keyed on referenceNumber",
+      "Native WHMCS refunds (reverse / refundAll)",
+      "AES-256-GCM encrypted credentials; branded admin dashboard"
+    ]
+  },
+  "support": {
+    "homepage": "https:\/\/7byte.dev\/",
+    "docs_url": "https:\/\/github.com\/7byteDev\/7byte-paycell-whmcs"
+  },
+  "authors": [
+    {
+      "name": "7byte.dev",
+      "homepage": "https:\/\/7byte.dev\/"
+    }
+  ]
+}
